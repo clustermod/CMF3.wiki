@@ -4,5 +4,5 @@ This framework was created by me over 2 years of mission making for CC, It has a
 * [Getting Started](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Getting-Started)
   * [Installing and using the framework](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Getting-Started#installing-and-using-the-framework)
   * [Functions](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Getting-Started#functions)
-* Documentation
+* [Documentation](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki)
   *  [Functions](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation)
