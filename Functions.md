@@ -12,6 +12,18 @@ This page details the usage of functions and how to call them.
 * [**Limited Respawns**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#limitedrespawns)
   * [limitedRespawns](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#limitedrespawns-1)
   * [limitedRespawnsSet](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#limitedrespawnsset-not-functional)
+* [Miscellaneous gameplay utilities](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#miscellaneous-gameplay-utilities)
+  * [restrictedVehicle](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#restrictedvehicle)
+  * [repairRearmTrigger](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#repairrearmtrigger)
+  * [rallyPoint](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#rallypoint)
+  * [safeStart](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#safestart)
+  * [chemical](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#chemical)
+* [Miscellaneous utilities](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#miscellaneous-utilities)
+  * [enhancedAttachTo](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#enhancedattachto)
+  * [setDate](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#setdate)
+  * [zeusFPS](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#zeusfps)
+  * [preventProne](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#preventprone)
+  * [countDown](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#countdown)
 
 ## Required utility functions
 ### EMFRoleSet
@@ -321,7 +333,8 @@ Prevent AI Units from going prone in COMBAT mode.
 {
     if (!isPlayer _x) then {
         [false, _x] call EMF_fnc_preventProne;
-    };																			} forEach allUnits;
+    };
+} forEach allUnits;
 ```
 ### countDown
 A function to display a countdown timer for all players.
