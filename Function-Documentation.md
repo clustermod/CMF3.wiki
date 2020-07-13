@@ -1,4 +1,4 @@
-# Functions
+# Functions Documentation
 This page details the usage of functions and how to call them.
 
 **Contents** 
