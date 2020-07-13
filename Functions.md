@@ -1,6 +1,13 @@
 # Functions
 This page details the usage of functions and how to call them.
 
+**Contents** 
+* [EMFRoleSet](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#emfroleset)
+* [kosherArsenal](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#kosherarsenal)
+* * [kosherArsenalLoad](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#kosherarsenalload)
+* * [kosherArsenal](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#kosherarsenal-1)
+* * [kosherAmmoBox](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#kosherammobox)
+
 ## Required utility functions
 ### EMFRoleSet
 This function sets the team and squad role of a playerunit, due to how i use EMF in missions it is required for a lot of functions in EMF. it is recommended you run this function for each playable unit in your mission.
@@ -82,4 +89,19 @@ This function creates a "Rearm Arsenal" at which players can restock on ammuniti
 **Examples**
 ```sqf
 [this] call EMF_fnc_kosherAmmoBox;
+```
+### kosherArsenalForce !!!not functional!!!
+This function forces the player into a arsenal similar to the initial spawn arsenal created with [kosherArsenal](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#kosherarsenal-1)
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<Unit\>] call EMF_fnc_kosherArsenalForce;  |
+| **Parameters:** | obj: Object - Unit to apply the arsenal to. |
+| **Return Value:** | Nothing |
+
+**Examples**
+```sqf
+[this] call EMF_fnc_kosherArsenalForce;
 ```
