@@ -9,6 +9,11 @@ The framework requires the mods listed in CC Core to function, to install it clo
 Or just download the zip file and extract to your mission root directory.
 
 ## Functions
+### EMF_fnc_EMFRoleSet(_obj, _role, _team[0])
+Sets a units role and team in mission context. _obj is unit to affect, _role is the squad role of given unit and _team is the team of given unit.
+
+This function is required for all player units in EMF.
+
 ### EMF_fnc_chemical(_unit, _level, _safeStart)
 > Makes wearing a mask mandatory, the _level var specifies the MOPP posture required and the _safeStart var specifies if the _unit will be affected at mission start or not.
 
