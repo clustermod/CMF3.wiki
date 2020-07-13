@@ -2,11 +2,13 @@
 This page details the usage of functions and how to call them.
 
 **Contents** 
-* [EMFRoleSet](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#emfroleset)
+* [Required Utility Functions](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions/_edit#required-utility-functions)
+  * [EMFRoleSet](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#emfroleset)
 * [kosherArsenal](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#kosherarsenal)
-* * [kosherArsenalLoad](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#kosherarsenalload)
-* * [kosherArsenal](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#kosherarsenal-1)
-* * [kosherAmmoBox](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#kosherammobox)
+  * [kosherArsenalLoad](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#kosherarsenalload)
+  * [kosherArsenal](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#kosherarsenal-1)
+  * [kosherAmmoBox](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#kosherammobox)
+  * [kosherArsenalForce](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#kosherarsenalforce-not-functional)
 
 ## Required utility functions
 ### EMFRoleSet
@@ -104,4 +106,45 @@ This function forces the player into a arsenal similar to the initial spawn arse
 **Examples**
 ```sqf
 [this] call EMF_fnc_kosherArsenalForce;
+```
+## LimitedRespawns
+This function library will give affected units a limited amount of respawns. If all provided respawns are spent player will become a spectator upon next respawn.
+
+### limitedRespawns
+This function initializes the the limited respawns library and sets the amount of respawns on a unit. it must be run locally (eg. from initPlayerLocal.sqf).
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<amount\>] call EMF_fnc_limitedRespawns;  |
+| **Parameters:** | amount: Number - Amount of respawns available for unit. |
+| **Return Value:** | Nothing |
+
+**Examples**
+```sqf
+[5] call EMF_fnc_limitedRespawns;
+```
+```sqf
+if (player getVariable ["unitTeamRole", 0] == 1) then {
+    [2] call EMF_fnc_limitedRespawns;
+} else {
+    [4] call EMF_fnc_limitedRespawns;
+};
+```
+### limitedRespawnsSet !!!not functional!!!
+This function sets the amount of respawns, it's a utility incase the zeus sees a need to add more respawns for a player.
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<obj\>, \<amount\>] call EMF_fnc_limitedRespawnsSet;  |
+| **Parameters:** | amount: Number - Amount of respawns available for unit. |
+|  | obj: Object - Unit to apply it to. |
+| **Return Value:** | Nothing |
+
+**Examples**
+```sqf
+[this, 5] call EMF_fnc_limitedRespawnsSet;
 ```
