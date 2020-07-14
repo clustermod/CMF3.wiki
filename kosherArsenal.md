@@ -354,6 +354,7 @@ if (!_rearmOnly) then {
 
 player setVariable ["EMF_KA_permittedGear", [_backpacks, _items, _magazines, _weapons], true];
 ```
+For more examples see [/rsc/loadouts/](https://github.com/Tapawingo/Eric-s-Mission-Framework/tree/master/rsc/loadouts)
 ## Using kosherArsenal in a mission
 Now that you have created a whitelist we will have to add it to a mission and call it. i recommend to call kosherArsenal from inside "initPlayerLocal.sqf" but aslong as it's called locally on each client it will work. First however you will need to complete 1 prerequisit:
 
