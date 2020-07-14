@@ -78,7 +78,7 @@ This function initializes kosherArsenal itself, it must be run locally (eg. from
 | ------------- | ------------- |
 | **Syntax:** | [\<Light\>, \<ForcePrimary\>] call EMF_fnc_kosherArsenal;  |
 | **Parameters:** | Light: Boolean - When true creates a light source at the arsenal to help with visibility. |
-|  | ForcePrimary: Boolean - When true will not allow player to exit arsenal unless a primary firearm has been equiped. |
+|  | ForcePrimary: Boolean - (Optional) When true will not allow player to exit arsenal unless a primary firearm has been equiped. [Default: true] |
 | **Return Value:** | Nothing |
 
 **Examples**
