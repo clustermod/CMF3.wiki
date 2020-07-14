@@ -1,6 +1,6 @@
 # kosherArsenal
 the kosherArsenal library is a collection of functions that provides a arsenal system which allows you to select loadout only upon initial respawn with whitelisted items based on squad role and team.
-##Content
+## Content
 * [Creating a whitelist](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/kosherArsenal#creating-a-whitelist)
 * [Using kosherArsenal in a mission](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/kosherArsenal#using-kosherarsenal-in-a-mission)
 ## Creating a whitelist
