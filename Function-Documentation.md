@@ -24,7 +24,7 @@ This page details the usage of functions and how to call them.
   * [zeusFPS](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#zeusfps)
   * [preventProne](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#preventprone)
   * [countDown](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#countdown)
-
+*** 
 ## Required utility functions
 ### EMFRoleSet
 This function sets the team and squad role of a playerunit, due to how i use EMF in missions it is required for a lot of functions in EMF. it is recommended you run this function for each playable unit in your mission.
@@ -46,7 +46,7 @@ This function sets the team and squad role of a playerunit, due to how i use EMF
 ```sqf
 [this, "MED", 1] call EMF_fnc_EMFRoleSet;
 ```
-
+*** 
 ## KosherArsenal
 This collection of functions are for kosher arsenal. A arsenal system which allows you to select loadout only upon initial respawn with whitelisted items based on squad role.
 ### kosherArsenalLoad
@@ -68,7 +68,7 @@ This function initializes kosherArsenal itself, it must be run locally (eg. from
 [["RUSSIA_LATE90_VDV_WDL"]] call EMF_fnc_kosherArsenalLoad;
 [false] call EMF_fnc_kosherArsenal;
 ```
-
+*** 
 ### kosherArsenal
 This function initializes kosherArsenal itself, it must be run locally (eg. from initPlayerLocal.sqf), it is blocking meaning it won't execute any code placed after the function call until the initial spawn arsenal has been exited.
 
@@ -92,6 +92,7 @@ This function initializes kosherArsenal itself, it must be run locally (eg. from
 [["GERMANY_MID90_ARMY_WDL"]] call EMF_fnc_kosherArsenalLoad;
 [false] call EMF_fnc_kosherArsenal;
 ```
+*** 
 ### kosherAmmoBox
 This function creates a "Rearm Arsenal" at which players can restock on ammunition, grenades, and misc items. It will allow players to save loadouts as well but won't allow loading or creating new ones. 
 
@@ -107,6 +108,7 @@ This function creates a "Rearm Arsenal" at which players can restock on ammuniti
 ```sqf
 [this] call EMF_fnc_kosherAmmoBox;
 ```
+*** 
 ### kosherArsenalForce !!!not functional!!!
 This function forces the player into a arsenal similar to the initial spawn arsenal created with [kosherArsenal](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#kosherarsenal-1)
 
@@ -122,6 +124,7 @@ This function forces the player into a arsenal similar to the initial spawn arse
 ```sqf
 [this] call EMF_fnc_kosherArsenalForce;
 ```
+*** 
 ## LimitedRespawns
 This function library will give affected units a limited amount of respawns. If all provided respawns are spent player will become a spectator upon next respawn.
 
@@ -147,6 +150,7 @@ if (player getVariable ["unitTeamRole", 0] == 1) then {
     [4] call EMF_fnc_limitedRespawns;
 };
 ```
+*** 
 ### limitedRespawnsSet !!!not functional!!!
 This function sets the amount of respawns, it's a utility incase the zeus sees a need to add more respawns for a player.
 
@@ -163,6 +167,7 @@ This function sets the amount of respawns, it's a utility incase the zeus sees a
 ```sqf
 [this, 5] call EMF_fnc_limitedRespawnsSet;
 ```
+*** 
 ## Miscellaneous gameplay utilities
 ### restrictedVehicle
 This function restricts a given vehicles operator roles (Driver, Gunner and Commander) to playerUnits with a given variablename set as true.
@@ -185,7 +190,7 @@ In init field of playerunits that is allowed to operate vehicle:
 ```sqf
 this setVariable ["BMPCREW", true, true];
 ```
-
+*** 
 ### repairRearmTrigger
 This function will repair and rearm objects passed to it in a KOTH style. Recommended to be used from a trigger, but can be used from anywhere.
 
@@ -213,6 +218,7 @@ On Activation
 ```sqf
 [thisList, false] call EMF_fnc_repairRearmTrigger;
 ```
+*** 
 ### rallyPoint
 This function creates a spawnpoint system similar to Squad's rally points. It must be run locally (eg. from initPlayerLocal.sqf).
 
@@ -235,6 +241,7 @@ if (player getVariable ["unitSquadRole", "RFL"] == "SL") then
 	[player, 5] call EMF_fnc_rallypoint;
 };
 ```
+*** 
 ### safeStart
 This function prevents players from shooting and killing eachother upon mission start until zeus starts the game. It must be run server side (eg. from init.sqf).
 
@@ -250,6 +257,7 @@ This function prevents players from shooting and killing eachother upon mission 
 ```sqf
 call EMF_fnc_safeStart;
 ```
+*** 
 ### chemical
 This function is ass don't use it.
 
@@ -267,6 +275,7 @@ This function is ass don't use it.
 ```sqf
 [player, 0, false] call EMF_fnc_chemical;
 ```
+*** 
 ## Miscellaneous utilities
 ### enhancedAttachTo
 This function simplifies and removes some of the requirements needed to sling load cargo. It must be run locally (eg. from initPlayerLocal.sqf).
@@ -283,6 +292,7 @@ This function simplifies and removes some of the requirements needed to sling lo
 ```sqf
 call EMF_fnc_enhancedAttachTo;
 ```
+*** 
 ### setDate
 This function freezes time entirely unlike setting "skipTime 0" which still moves time at a very slow pace. Run this from init.sqf.
 
@@ -298,6 +308,7 @@ This function freezes time entirely unlike setting "skipTime 0" which still move
 ```sqf
 call EMF_fnc_setDate;
 ```
+*** 
 ### zeusFPS
 This function creates a 3D display which will display playerUnits current FPS for ZeusLogicInterfaces. It must be run locally (eg. from initPlayerLocal.sqf).
 
@@ -313,6 +324,7 @@ This function creates a 3D display which will display playerUnits current FPS fo
 ```sqf
 call EMF_fnc_zeusFPS;
 ```
+*** 
 ### preventProne
 Prevent AI Units from going prone in COMBAT mode.
 
@@ -336,6 +348,7 @@ Prevent AI Units from going prone in COMBAT mode.
     };
 } forEach allUnits;
 ```
+*** 
 ### countDown
 A function to display a countdown timer for all players.
 
