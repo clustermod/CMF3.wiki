@@ -351,3 +351,16 @@ if (!_rearmOnly) then {
 
 player setVariable ["EMF_KA_permittedGear", [_backpacks, _items, _magazines, _weapons], true];
 ```
+## Using kosherArsenal in a mission
+Now that you have created a whitelist we will have to add it to a mission and call it. i recommend to call kosherArsenal from inside "initPlayerLocal.sqf" but aslong as it's called locally on each client it will work. First however you will need to complete 1 prerequisit:
+
+EMF_fnc_EMFRoleSet must have been called on each of the playerunits in the mission, place the following in your playerunit's init and change the role and team to whatever you desire:
+```sqf
+[this, "RFL", 0] call EMF_fnc_EMFRoleSet;
+```
+Once this has been done put the following inside "initPlayerLocal.sqf":
+```sqf
+[["\<Your Whitelist File Name\>"]] call EMF_fnc_kosherArsenalLoad;
+call EMF_fnc_kosherArsenal;
+```
+Now you should have a fully functional arsenal, If you want o have more teams just add a comma after "\<Your Whitelist File Name\>" and put the next whitelist filename. To use the second whitelist set the team of a playerunit to 1 instead of 0.
