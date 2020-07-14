@@ -1,7 +1,7 @@
 # Functions Documentation
 This page details the usage of functions and how to call them.
 
-**Contents** 
+## Contents
 * [**Required Utility Functions**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#required-utility-functions)
   * [EMFRoleSet](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#emfroleset)
 * [**kosherArsenal**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#kosherarsenal)
