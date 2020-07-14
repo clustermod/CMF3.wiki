@@ -1,6 +1,8 @@
 # Getting Started
 This chapter introduces some core concepts of EMF, including function annotations.
-
+## Contents
+* [Installing and using the framework](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Getting-Started#installing-and-using-the-framework)
+* [Functions](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Getting-Started#functions)
 ## Installing and using the framework
 The framework requires the mods listed in CC Core to function, to install it clone this repository into your mission root directory:
 
