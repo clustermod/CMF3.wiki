@@ -366,4 +366,4 @@ Once this has been done put the following inside "initPlayerLocal.sqf":
 [["\<Your Whitelist File Name\>"]] call EMF_fnc_kosherArsenalLoad;
 call EMF_fnc_kosherArsenal;
 ```
-Now you should have a fully functional arsenal, If you want o have more teams just add a comma after "\<Your Whitelist File Name\>" and put the next whitelist filename. To use the second whitelist set the team of a playerunit to 1 instead of 0.
+Now you should have a fully functional arsenal, If you want to have more teams just add a comma after "\<Your Whitelist File Name\>" and put the next whitelist filename. To use the second whitelist set the team of a playerunit to 1 instead of 0.
