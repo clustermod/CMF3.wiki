@@ -364,12 +364,12 @@ EMF_fnc_EMFRoleSet must have been called on each of the playerunits in the missi
 ```
 Once this has been done put the following inside "initPlayerLocal.sqf":
 ```sqf
-[["\<Your Whitelist File Name\>"]] call EMF_fnc_kosherArsenalLoad;
+[["<Your Whitelist File Name>"]] call EMF_fnc_kosherArsenalLoad;
 call EMF_fnc_kosherArsenal;
 ```
 Now you should have a fully functional arsenal, If you want to have more teams just add a comma after "\<Your Whitelist File Name\>" and put the next whitelist filename. 
 ```sqf
-[["\<Your Whitelist File Name 1\>", "\<Your Whitelist File Name 2\>"]] call EMF_fnc_kosherArsenalLoad;
+[["<Your Whitelist File Name 1>", "<Your Whitelist File Name 2>"]] call EMF_fnc_kosherArsenalLoad;
 call EMF_fnc_kosherArsenal;
 ```
 Each whitelist defined in the array increments the team by 1, so the first element is team 0, the second is 1, the third is 2 and so on.
