@@ -258,24 +258,6 @@ This function prevents players from shooting and killing eachother upon mission 
 call EMF_fnc_safeStart;
 ```
 *** 
-### chemical
-This function is ass don't use it.
-
-**Syntax**
-
-|  |  |
-| ------------- | ------------- |
-| **Syntax:** | [\<Unit\>, \<MOPPLevel\>, \<safeStart\>] call EMF_fnc_chemical;  |
-| **Parameters:** | Unit: Object - Unit to apply to. |
-|  | MOPPLevel: Number - Level of protection needed, possible values are: [0, 1, 2] |
-|  | safeStart: Boolean - (Optional) When true prevents player from being affected by the gas until game start. [Default: false] |
-| **Return Value:** | Nothing |
-
-**Examples**
-```sqf
-[player, 0, false] call EMF_fnc_chemical;
-```
-*** 
 ## Miscellaneous utilities
 ### enhancedAttachTo
 This function simplifies and removes some of the requirements needed to sling load cargo. It must be run locally (eg. from initPlayerLocal.sqf).
