@@ -16,11 +16,6 @@ Sets a units role and team in mission context. _obj is unit to affect, _role is 
 
 This function is required for all player units in EMF.
 
-### EMF_fnc_chemical(_unit, _level, _safeStart)
-> Makes wearing a mask mandatory, the _level var specifies the MOPP posture required and the _safeStart var specifies if the _unit will be affected at mission start or not.
-
-This function currently doesn't work.
-
 ### EMF_fnc_countDown(_time, _text, _blocking[false])
 > Fairly self explanatory, creates a countdown visible to all players, _time is time in seconds, _text is text that will be shown next to the countdown and _blocking defines if it should block further script execution until countdown is finished (default false).
 
