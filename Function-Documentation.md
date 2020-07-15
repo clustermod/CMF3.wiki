@@ -17,7 +17,6 @@ This page details the usage of functions and how to call them.
   * [repairRearmTrigger](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#repairrearmtrigger)
   * [rallyPoint](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#rallypoint)
   * [safeStart](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#safestart)
-  * [chemical](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#chemical)
 * [**Miscellaneous utilities**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#miscellaneous-utilities)
   * [enhancedAttachTo](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#enhancedattachto)
   * [setDate](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#setdate)
