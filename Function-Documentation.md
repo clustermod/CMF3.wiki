@@ -226,8 +226,9 @@ This function creates a spawnpoint system similar to Squad's rally points. It mu
 |  |  |
 | ------------- | ------------- |
 | **Syntax:** | [\<Unit\>, \<Cooldown\>] call EMF_fnc_rallyPoint;  |
-| **Parameters:** | Unit: Object - Unit to apply to. |
+| **Parameters:** | Unit: Object/Array/String - Unit, Units or role to apply to. |
 |  | Cooldown: Number - (Optional) The cooldown between rally placements.[Default: 10] |
+|  | PhysicalObject: String - (Optional) classname of the object to use.[Default: "Misc_backpackheap_EP1"] |
 | **Return Value:** | Nothing |
 
 **Examples**
@@ -235,10 +236,10 @@ This function creates a spawnpoint system similar to Squad's rally points. It mu
 [player, 5] call EMF_fnc_rallyPoint;
 ```
 ```sqf
-if (player getVariable ["unitSquadRole", "RFL"] == "SL") then
-{
-	[player, 5] call EMF_fnc_rallypoint;
-};
+["SL", 5, "Vysilacka"] call EMF_fnc_rallypoint;
+```
+```sqf
+[[Unit1, Unit2, Unit3], 15] call EMF_fnc_rallypoint;
 ```
 *** 
 ### safeStart
@@ -314,20 +315,15 @@ Prevent AI Units from going prone in COMBAT mode.
 |  |  |
 | ------------- | ------------- |
 | **Syntax:** | [\<all\>, \<mixed\>] call EMF_fnc_preventProne;  |
-| **Parameters:** | all: Boolean - Apply to all existing AI Units. |
-|  | mixed: Object/Array - if all is false unit to affect, if all is true an array of units to affect or leave empty for all units. |
+| **Parameters:** | Unit: Object/Array - Unit or units to apply to. |
 | **Return Value:** | Nothing |
 
 **Examples**
 ```sqf
-[false, this] call EMF_fnc_preventProne;
+[this] call EMF_fnc_preventProne;
 ```
 ```sqf
-{
-    if (!isPlayer _x) then {
-        [false, _x] call EMF_fnc_preventProne;
-    };
-} forEach allUnits;
+[[Unit1, Unit2]] call EMF_fnc_preventProne;
 ```
 *** 
 ### countDown
