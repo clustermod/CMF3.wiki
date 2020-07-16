@@ -225,7 +225,7 @@ This function creates a spawnpoint system similar to Squad's rally points. It mu
 
 |  |  |
 | ------------- | ------------- |
-| **Syntax:** | [\<Unit\>, \<Cooldown\>] call EMF_fnc_rallyPoint;  |
+| **Syntax:** | [\<Unit\>, \<Cooldown\>, \<PhysicalObject\>] call EMF_fnc_rallyPoint;  |
 | **Parameters:** | Unit: Object/Array/String - Unit, Units or role to apply to. |
 |  | Cooldown: Number - (Optional) The cooldown between rally placements.[Default: 10] |
 |  | PhysicalObject: String - (Optional) classname of the object to use.[Default: "Misc_backpackheap_EP1"] |
