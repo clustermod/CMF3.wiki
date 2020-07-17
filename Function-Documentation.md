@@ -210,8 +210,8 @@ Trigger
 | Activation | Any Player |
 | Activation Type | Present |
 | Condition | this |
-| Server Only| \* |
-| Repeatable| \* |
+| Server Only| True |
+| Repeatable| True |
 
 On Activation
 ```sqf
