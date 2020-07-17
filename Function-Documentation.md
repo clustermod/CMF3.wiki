@@ -2,7 +2,7 @@
 This page details the usage of functions and how to call them.
 
 ## Contents
-* [*Event Scripts**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#required-utility-functions)
+* [**Event Scripts**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#event-scripts)
   * Will finish this section someday
 * [**Required Utility Functions**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#required-utility-functions)
   * [EMFRoleSet](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#emfroleset)
