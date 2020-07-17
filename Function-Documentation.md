@@ -2,6 +2,8 @@
 This page details the usage of functions and how to call them.
 
 ## Contents
+* [*Event Scripts**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#required-utility-functions)
+  * Will finish this section someday
 * [**Required Utility Functions**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#required-utility-functions)
   * [EMFRoleSet](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#emfroleset)
 * [**kosherArsenal**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#kosherarsenal)
@@ -24,6 +26,8 @@ This page details the usage of functions and how to call them.
   * [preventProne](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#preventprone)
   * [countDown](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#countdown)
 *** 
+## Event Scripts
+I'll get to this someday, for now reference BIS wiki: [Event Scripts](https://community.bistudio.com/wiki/Event_Scripts)
 ## Required utility functions
 ### EMFRoleSet
 This function sets the team and squad role of a playerunit, due to how i use EMF in missions it is required for a lot of functions in EMF. it is recommended you run this function for each playable unit in your mission.
