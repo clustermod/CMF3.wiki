@@ -134,8 +134,9 @@ This function initializes the the limited respawns library and sets the amount o
 
 |  |  |
 | ------------- | ------------- |
-| **Syntax:** | [\<amount\>] call EMF_fnc_limitedRespawns;  |
+| **Syntax:** | [\<amount\>, \<teamLimit\>] call EMF_fnc_limitedRespawns;  |
 | **Parameters:** | amount: Number - Amount of respawns available for unit. |
+|  | teamLimit: Number - (Optional) Only apply to supplied team [Default: nil]. |
 | **Return Value:** | Nothing |
 
 **Examples**
@@ -143,11 +144,10 @@ This function initializes the the limited respawns library and sets the amount o
 [5] call EMF_fnc_limitedRespawns;
 ```
 ```sqf
-if (player getVariable ["unitTeamRole", 0] == 1) then {
-    [2] call EMF_fnc_limitedRespawns;
-} else {
-    [4] call EMF_fnc_limitedRespawns;
-};
+// 2 respawns for team 0
+[2, 0] call EMF_fnc_limitedRespawns;
+// 5 respawns for team 1
+[5, 1] call EMF_fnc_limitedRespawns;
 ```
 *** 
 ### limitedRespawnsSet !!!not functional!!!
