@@ -25,6 +25,11 @@ This page details the usage of functions and how to call them.
   * [zeusFPS](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#zeusfps)
   * [preventProne](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#preventprone)
   * [countDown](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#countdown)
+  * [slotLimit](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#slotlimit)
+  * [notZeus](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#notzeus)
+* [**Init functions**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#init-functions)
+  * [setSkill](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#setskill)
+  * [blockTextChat](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#blocktextchat)
 *** 
 ## Event Scripts
 I'll get to this someday, for now reference BIS wiki: [Event Scripts](https://community.bistudio.com/wiki/Event_Scripts) and [Initialization Order](https://community.bistudio.com/wiki/Initialization_Order)
