@@ -3,7 +3,11 @@ This page details the usage of functions and how to call them.
 
 ## Contents
 * [**Event Scripts**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#event-scripts)
-  * Will finish this section someday
+  * [init.sqf](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#initsqf)
+  * [initPlayerLocal.sqf](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#initplayerlocalsqf)
+  * [onPlayerKilled.sqf](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#onplayerkilledsqf)
+  * [onPlayerRespawn.sqf](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#onplayerrespawnsqf)
+  * [init3DEN.sqf](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#init3densqf)
 * [**Required Utility Functions**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#required-utility-functions)
   * [EMFRoleSet](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#emfroleset)
 * [**kosherArsenal**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#kosherarsenal)
