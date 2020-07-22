@@ -32,7 +32,17 @@ This page details the usage of functions and how to call them.
   * [blockTextChat](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#blocktextchat)
 *** 
 ## Event Scripts
-I'll get to this someday, for now reference BIS wiki: [Event Scripts](https://community.bistudio.com/wiki/Event_Scripts) and [Initialization Order](https://community.bistudio.com/wiki/Initialization_Order)
+Arma default event scripts, to see the initialzation order go to: [Initialization Order](https://community.bistudio.com/wiki/Initialization_Order)
+### init.sqf
+mission initialization, executed on server side when mission is started (before briefing screen).
+### initPlayerLocal.sqf
+JIP initialization, executed locally when player joins mission.
+### onPlayerKilled.sqf
+Executed locally when player is killed in a singleplayer or in a multiplayer mission.
+### onPlayerRespawn.sqf
+Executed locally when player respawns in a singleplayer or in a multiplayer mission with "BASE" respawn type.
+### init3DEN.sqf
+Executed when loading a scenario in Eden Editor if the file is present. Useful for executing scenario-specific editor functionality. Not included in EMF but is mentioned here since it really helps when using color corrections.
 ## Required utility functions
 ### EMFRoleSet
 This function sets the team and squad role of a playerunit, due to how i use EMF in missions it is required for a lot of functions in EMF. it is recommended you run this function for each playable unit in your mission.
