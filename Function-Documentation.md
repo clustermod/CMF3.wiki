@@ -40,7 +40,7 @@ This function sets the team and squad role of a playerunit, due to how i use EMF
 | **Parameters:** | Unit: Object - Unit to affect. |
 |  | Role: String - Unit's Squad Role as defined in the loadout whitelist. |
 |  | Team: Number - (Optional) Sets team. [Default: 0] |
-| **Return Value:** | Nothing |
+| **Return Value:** | Boolean - Returns true on success. |
 
 **Examples**
 ```sqf
@@ -61,7 +61,7 @@ This function initializes kosherArsenal itself, it must be run locally (eg. from
 | ------------- | ------------- |
 | **Syntax:** | [\<loadoutArray\>] call EMF_fnc_kosherArsenalLoad;  |
 | **Parameters:** | loadoutArray: Array - Array containing the names of the whitelist files to use(files must be in /rsc/loadouts) team number is decided by the element sequence where the first element is team 0. |
-| **Return Value:** | Nothing |
+| **Return Value:** | Boolean - Returns true on success. |
 
 **Examples**
 ```sqf
@@ -82,7 +82,7 @@ This function initializes kosherArsenal itself, it must be run locally (eg. from
 | **Syntax:** | [\<Light\>, \<ForcePrimary\>] call EMF_fnc_kosherArsenal;  |
 | **Parameters:** | Light: Boolean - (Optional) When true creates a light source at the arsenal to help with visibility. [Default: false] |
 |  | ForcePrimary: Boolean - (Optional) When true will not allow player to exit arsenal unless a primary firearm has been equiped. [Default: true] |
-| **Return Value:** | Nothing |
+| **Return Value:** | Boolean - Returns true on success. |
 
 **Examples**
 ```sqf
@@ -105,7 +105,7 @@ This function creates a "Rearm Arsenal" at which players can restock on ammuniti
 | ------------- | ------------- |
 | **Syntax:** | [\<obj\>] call EMF_fnc_kosherAmmoBox;  |
 | **Parameters:** | obj: Object - Object to apply the arsenal to. |
-| **Return Value:** | Nothing |
+| **Return Value:** | Boolean - Returns true on success. |
 
 **Examples**
 ```sqf
@@ -121,7 +121,7 @@ This function forces the player into a arsenal similar to the initial spawn arse
 | ------------- | ------------- |
 | **Syntax:** | [\<Unit\>] call EMF_fnc_kosherArsenalForce;  |
 | **Parameters:** | obj: Object - Unit to apply the arsenal to. |
-| **Return Value:** | Nothing |
+| **Return Value:** | Boolean - Returns true on success. |
 
 **Examples**
 ```sqf
@@ -141,7 +141,7 @@ This function initializes the the limited respawns library and sets the amount o
 | **Syntax:** | [\<amount\>, \<teamLimit\>] call EMF_fnc_limitedRespawns;  |
 | **Parameters:** | amount: Number - Amount of respawns available for unit. |
 |  | teamLimit: Number - (Optional) Only apply to supplied team [Default: nil]. |
-| **Return Value:** | Nothing |
+| **Return Value:** | Boolean - Returns true on success. |
 
 **Examples**
 ```sqf
@@ -164,7 +164,7 @@ This function sets the amount of respawns, it's a utility incase the zeus sees a
 | **Syntax:** | [\<obj\>, \<amount\>] call EMF_fnc_limitedRespawnsSet;  |
 | **Parameters:** | amount: Number - Amount of respawns available for unit. |
 |  | obj: Object - Unit to apply it to. |
-| **Return Value:** | Nothing |
+| **Return Value:** | Boolean - Returns true on success. |
 
 **Examples**
 ```sqf
@@ -183,7 +183,7 @@ This function restricts a given vehicles operator roles (Driver, Gunner and Comm
 | **Parameters:** | obj: Object - Vehicle to apply restrictions to. |
 |  | VarName: String - Variablename to check for on unitNamespace of entered unit. |
 |  | Text: String - Text to display upon unit being kicked out of seat. |
-| **Return Value:** | Nothing |
+| **Return Value:** | Boolean - Returns true on success. |
 
 **Examples**
 ```sqf
@@ -204,7 +204,7 @@ This function will repair and rearm objects passed to it in a KOTH style. Recomm
 | **Syntax:** | [\<vehicleArray\>, \<allowDamage\>] call EMF_fnc_repairRearmTrigger;  |
 | **Parameters:** | vehicleArray: Array of objects - Array of units to try and apply to. |
 |  | allowDamage: Boolean - (Optional) when true makes vehicle invincible for the duration of the repair/rearm session. [Default: true] |
-| **Return Value:** | Nothing |
+| **Return Value:** | Boolean - Returns true on success. |
 
 **Examples**
 
@@ -233,7 +233,7 @@ This function creates a spawnpoint system similar to Squad's rally points. It mu
 | **Parameters:** | Unit: Object/Array/String - Unit, Units or role to apply to. |
 |  | Cooldown: Number - (Optional) The cooldown between rally placements.[Default: 10] |
 |  | PhysicalObject: String - (Optional) classname of the object to use.[Default: "Misc_backpackheap_EP1"] |
-| **Return Value:** | Nothing |
+| **Return Value:** | Boolean - Returns true on success. |
 
 **Examples**
 ```sqf
@@ -255,7 +255,7 @@ This function prevents players from shooting and killing eachother upon mission 
 | ------------- | ------------- |
 | **Syntax:** | call EMF_fnc_safeStart;  |
 | **Parameters:** |  |
-| **Return Value:** | Nothing |
+| **Return Value:** | Boolean - Returns true on success. |
 
 **Examples**
 ```sqf
@@ -272,7 +272,7 @@ This function simplifies and removes some of the requirements needed to sling lo
 | ------------- | ------------- |
 | **Syntax:** | call EMF_fnc_enhancedAttachTo;  |
 | **Parameters:** |  |
-| **Return Value:** | Nothing |
+| **Return Value:** | Boolean - Returns true on success. |
 
 **Examples**
 ```sqf
@@ -304,7 +304,7 @@ This function creates a 3D display which will display playerUnits current FPS fo
 | ------------- | ------------- |
 | **Syntax:** | call EMF_fnc_zeusFPS;  |
 | **Parameters:** |  |
-| **Return Value:** | Nothing |
+| **Return Value:** | Boolean - Returns true on success. |
 
 **Examples**
 ```sqf
@@ -320,7 +320,7 @@ Prevent AI Units from going prone in COMBAT mode.
 | ------------- | ------------- |
 | **Syntax:** | [\<all\>, \<mixed\>] call EMF_fnc_preventProne;  |
 | **Parameters:** | Unit: Object/Array - Unit or units to apply to. |
-| **Return Value:** | Nothing |
+| **Return Value:** | Boolean - Returns true on success. |
 
 **Examples**
 ```sqf
@@ -341,7 +341,7 @@ A function to display a countdown timer for all players.
 | **Parameters:** | Time: Number - Time to countdown in seconds. |
 |  | Text: String - Text to display with countdown. |
 |  | Blocking: Boolean - (Optional) When true Will block further execution of code until countdown is finished. [Default: false] |
-| **Return Value:** | Nothing |
+| **Return Value:** | Boolean - Returns true on success. |
 
 **Examples**
 ```sqf
@@ -351,3 +351,41 @@ A function to display a countdown timer for all players.
 [30, "Nuclear meltdown in: ", true] call EMF_fnc_countDown;
 hint "Reactor is melting down";
 ```
+### slotLimit
+Limit a slot by player amount.
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<Amount\>] call EMF_fnc_slotLimit;  |
+| **Parameters:** | Amount: Number - Minimum amount of players before role can be joined. |
+| **Return Value:** | Boolean - Returns true on success. |
+
+**Examples**
+```sqf
+[5] call EMF_fnc_slotLimit;
+```
+### notZeus
+Limit a zeus slots to provided User IDs.
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<allowedUIDs\>] call EMF_fnc_notZeus;  |
+| **Parameters:** | allowedUIDs: Array - Array of strings of allowed UIDs. |
+| **Return Value:** | Boolean - Returns true on success. |
+
+**Examples**
+```sqf
+[["76561198065818848", "76064198065872865"]] call EMF_fnc_notZeus;
+```
+## init functions
+Functions that are automatically calledupon mission start.
+### setSkill
+A function that sets AI skills to use area suppression instead of accurate suppression
+
+### blockTextChat
+A function that removes unnecessary radio channels and adds a channel for tentative plans and one for zeus interaction.
+
