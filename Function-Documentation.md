@@ -400,6 +400,21 @@ Limit a zeus slots to provided User IDs.
 ```sqf
 [["76561198065818848", "76064198065872865"]] call EMF_fnc_notZeus;
 ```
+### resizeMapMarkers
+Keep marker size consistent, can be disabled by client.
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [call EMF_fnc_resizeMapMarkers;  |
+| **Parameters:** |  |
+| **Return Value:** |  |
+
+**Examples**
+```sqf
+call EMF_fnc_resizeMapMarkers;
+```
 ## init functions
 Functions that are automatically calledupon mission start.
 ### setSkill
