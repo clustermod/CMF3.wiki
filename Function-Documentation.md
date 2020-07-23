@@ -31,6 +31,7 @@ This page details the usage of functions and how to call them.
   * [countDown](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#countdown)
   * [slotLimit](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#slotlimit)
   * [notZeus](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#notzeus)
+  * [resizeMapMarkers](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#resizemapmarkers)
 * [**Init functions**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#init-functions)
   * [setSkill](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#setskill)
   * [blockTextChat](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#blocktextchat)
@@ -407,7 +408,7 @@ Keep marker size consistent, can be disabled by client.
 
 |  |  |
 | ------------- | ------------- |
-| **Syntax:** | [call EMF_fnc_resizeMapMarkers;  |
+| **Syntax:** | call EMF_fnc_resizeMapMarkers;  |
 | **Parameters:** |  |
 | **Return Value:** |  |
 
