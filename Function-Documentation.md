@@ -23,6 +23,9 @@ This page details the usage of functions and how to call them.
   * [repairRearmTrigger](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#repairrearmtrigger)
   * [rallyPoint](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#rallypoint)
   * [safeStart](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#safestart)
+  * [slingPrimary](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#safestart)
+  * [tracers](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#safestart)
+  * [unitInvestigate](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#safestart)
 * [**Miscellaneous utilities**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#miscellaneous-utilities)
   * [enhancedAttachTo](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#enhancedattachto)
   * [setDate](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#setdate)
@@ -280,6 +283,67 @@ This function prevents players from shooting and killing eachother upon mission 
 **Examples**
 ```sqf
 call EMF_fnc_safeStart;
+```
+***
+### slingPrimary
+This function enables slinging your primary firearm onto your back. It must be run locally (eg. from initPlayerLocal.sqf).
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<Unit\>] call EMF_fnc_slingPrimary;  |
+| **Parameters:** | Unit: Object/Array/String - Unit, Units or role to apply to. |
+| **Return Value:** | None. |
+
+**Examples**
+```sqf
+["BREACHER"] call EMF_fnc_slingPrimary;
+```
+***
+### tracers
+This function adds tracers and/or flashlights to specified units. It must be run serverside (eg. from init.sqf).
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<Unit\>, \<ZeusSpawned\>, \<RandomModel\>, \<Flashlight\>, \<Players\>] call EMF_fnc_tracers;  |
+| **Parameters:** | Unit: Side/Array/String - Side, Units or role to apply to. [Default: allUnits] |
+|  | ZeusSpawned: Boolean - Apply to units spawned in zeus? [Default: false] |
+|  | RandomModel: Boolean - use random magazine model or attempt to find one of the same kind. [Default: false] |
+|  | Flashlight: Boolean - Add flashlight to unit. [Default: true] |
+|  | Players: Boolean - Affect player units aswell. [Default: false] |
+| **Return Value:** | None. |
+
+**Examples**
+```sqf
+// Applies to all opfor units
+[east] call EMF_fnc_tracers;
+```
+```sqf
+// Apply to all units and zeus spawned units but don't add flashlight
+[allUnits, true, false, false] call EMF_fnc_tracers;
+```
+***
+### unitInvestigate
+Have enemy units within x range investigate shots. It must be run locally (eg. from initPlayerLocal.sqf).
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<InvestigateRadius\>, \<WaypointRadius\>] call EMF_fnc_unitInvestigate;  |
+| **Parameters:** | InvestigateRadius: Number - Max range in meters AI will go and investigate shots. [Default: 300] |
+|  | WaypointRadius: Number - Radius in meters to place waypoint around player [Default: 15] |
+| **Return Value:** | None. |
+
+**Examples**
+```sqf
+[] call EMF_fnc_unitInvestigate;
+```
+```sqf
+[150, 30] call EMF_fnc_unitInvestigate;
 ```
 *** 
 ## Miscellaneous utilities
