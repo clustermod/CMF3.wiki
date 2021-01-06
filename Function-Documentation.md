@@ -35,6 +35,8 @@ This page details the usage of functions and how to call them.
   * [slotLimit](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#slotlimit)
   * [notZeus](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#notzeus)
   * [resizeMapMarkers](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#resizemapmarkers)
+  * [getParamValue](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#getparamvalue)
+  * [nearestPlayer](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#nearestplayer)
 * [**Init functions**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#init-functions)
   * [setSkill](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#setskill)
   * [blockTextChat](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#blocktextchat)
@@ -135,7 +137,7 @@ This function creates a "Rearm Arsenal" at which players can restock on ammuniti
 [this] call EMF_fnc_kosherAmmoBox;
 ```
 *** 
-### kosherArsenalForce !!!not functional!!!
+### kosherArsenalForce
 This function forces the player into a arsenal similar to the initial spawn arsenal created with [kosherArsenal](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Functions#kosherarsenal-1)
 
 **Syntax**
@@ -194,6 +196,178 @@ This function sets the amount of respawns, it's a utility incase the zeus sees a
 [this, 5] call EMF_fnc_limitedRespawnsSet;
 ```
 *** 
+## Eric's Damage Handling Modification
+### ehdm_vehicleInit
+Initializes EDHM on vehicle, this making it so the vehicle will only be disabled and not destroyed upon full damage. Armor will catch fire and the crew will catch fire aswell.
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<vehicle\>] call EMF_fnc_ehdm_vehicleInit;  |
+| **Parameters:** | vehicle: Object - Vehicle to apply EDHM to. |
+| **Return Value:** | None. |
+
+**Examples**
+```sqf
+[this] call EMF_fnc_ehdm_vehicleInit;
+```
+***
+### armorFire
+Handles armor on fire for EHDM.
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<vehicle\>] call EMF_fnc_armorFire;  |
+| **Parameters:** | vehicle: Object - Vehicle to set on fire. |
+| **Return Value:** | None. |
+
+**Examples**
+```sqf
+[this] call EMF_fnc_armorFire;
+```
+***
+### handleCameraEffects
+Handles visual effects in EHDM.
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<vehicle\>, \<crew\>, \<playerDamage\>] call EMF_fnc_handleCameraEffects;  |
+| **Parameters:** | vehicle: Object - Vehicle to set on fire. |
+|  | crew: Array - Vehicle crew to apply effects to. |
+|  | playerDamage: Number - EDHM Damage class. |
+| **Return Value:** | None. |
+
+**Examples**
+```sqf
+[this, [p1, p2], 2] call EMF_fnc_handleCameraEffects;
+```
+***
+### handleEffects
+Handles explosion effects for EHDM.
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<vehicle\>, \<Damage\>] call EMF_fnc_handleEffects;  |
+| **Parameters:** | vehicle: Object - Vehicle to set on fire. |
+|  | Damage: Number - Damage caused by projectile. |
+| **Return Value:** | None. |
+
+**Examples**
+```sqf
+[this, 2500] call EMF_fnc_handleEffects;
+```
+***
+### handleMedical
+Handles local unit injuries for EHDM.
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<playerDamage\>] call EMF_fnc_handleMedical;  |
+| **Parameters:** | playerDamage: Number - EDHM damage class. |
+| **Return Value:** | None. |
+
+**Examples**
+```sqf
+[3] call EMF_fnc_handleMedical;
+```
+***
+### handleUnitOnFire
+Handles units on fire for EHDM.
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<Unit\>, \<Lifetime\>, \<Lifetime\>] call EMF_fnc_handleUnitOnFire;  |
+| **Parameters:** | Unit: Object - Unit to set on fire. |
+|  | Lifetime: Number - Time in seconds for the unit to be on fire. |
+|  | Rolls: Number - How many rolls a player has to do to stop the fire. |
+| **Return Value:** | None. |
+
+**Examples**
+```sqf
+[this, 60, 3] call EMF_fnc_handleUnitOnFire;
+```
+***
+### largeExplosion
+Large explosion effect.
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<Position\>, \<Shockwave\>, \<SurfaceType\>] call EMF_fnc_largeExplosion;  |
+| **Parameters:** | Position: Array - PositionATL where the explosion should occur. |
+|  | Shockwave: Boolean - If explosion should have a shockwave effect. |
+|  | SurfaceType: Number - EDHM surface class. |
+| **Return Value:** | None. |
+
+**Examples**
+```sqf
+[(getPos this), true, 4] call EMF_fnc_largeExplosion;
+```
+***
+### mediumExplosion
+Medium explosion effect.
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<Position\>, \<Shockwave\>, \<SurfaceType\>] call EMF_fnc_mediumExplosion;  |
+| **Parameters:** | Position: Array - PositionATL where the explosion should occur. |
+|  | Shockwave: Boolean - If explosion should have a shockwave effect. |
+|  | SurfaceType: Number - EDHM surface class. |
+| **Return Value:** | None. |
+
+**Examples**
+```sqf
+[(getPos this), true, 4] call EMF_fnc_mediumExplosion;
+```
+***
+### smallExplosion
+Small explosion effect.
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<Position\>, \<Shockwave\>, \<SurfaceType\>] call EMF_fnc_smallExplosion;  |
+| **Parameters:** | Position: Array - PositionATL where the explosion should occur. |
+|  | Shockwave: Boolean - If explosion should have a shockwave effect. |
+|  | SurfaceType: Number - EDHM surface class. |
+| **Return Value:** | None. |
+
+**Examples**
+```sqf
+[(getPos this), true, 4] call EMF_fnc_smallExplosion;
+```
+***
+### postProcess
+Handle postprocess effects for EDHM.
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<playerDamage\>] call EMF_fnc_postProcess;  |
+| **Parameters:** | playerDamage: Number - EDHM damage class. |
+| **Return Value:** | None. |
+
+**Examples**
+```sqf
+[1] call EMF_fnc_postProcess;
+```
+***
 ## Miscellaneous gameplay utilities
 ### restrictedVehicle
 This function restricts a given vehicles operator roles (Driver, Gunner and Commander) to playerUnits with a given variablename set as true.
@@ -435,6 +609,7 @@ A function to display a countdown timer for all players.
 [30, "Nuclear meltdown in: ", true] call EMF_fnc_countDown;
 hint "Reactor is melting down";
 ```
+***
 ### slotLimit
 Limit a slot by player amount.
 
@@ -450,6 +625,7 @@ Limit a slot by player amount.
 ```sqf
 [5] call EMF_fnc_slotLimit;
 ```
+***
 ### notZeus
 Limit a zeus slots to provided User IDs.
 
@@ -465,6 +641,7 @@ Limit a zeus slots to provided User IDs.
 ```sqf
 [["76561198065818848", "76064198065872865"]] call EMF_fnc_notZeus;
 ```
+***
 ### getParamValue
 Returns a Parameter from an array by key.
 
@@ -481,6 +658,7 @@ Returns a Parameter from an array by key.
 ```sqf
 [[["Param1", "Value1"], ["Param2", 5]], "Param2"] call EMF_fnc_getParamValue;
 ```
+***
 ### nearestPlayer
 Returns the nearest player to unit.
 
