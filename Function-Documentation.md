@@ -177,8 +177,8 @@ This function initializes the the limited respawns library and sets the amount o
 [5, 1] call EMF_fnc_limitedRespawns;
 ```
 *** 
-### limitedRespawnsSet !!!not functional!!!
-This function sets the amount of respawns, it's a utility incase the zeus sees a need to add more respawns for a player.
+### limitedRespawnsSet
+This function sets the amount of respawns, it's a utility incase the zeus sees a need to add more respawns for a player. It also functions as a revive to bring spectators back to life.
 
 **Syntax**
 
@@ -465,26 +465,42 @@ Limit a zeus slots to provided User IDs.
 ```sqf
 [["76561198065818848", "76064198065872865"]] call EMF_fnc_notZeus;
 ```
-### resizeMapMarkers
-Keep marker size consistent, can be disabled by client.
+### getParamValue
+Returns a Parameter from an array by key.
 
 **Syntax**
 
 |  |  |
 | ------------- | ------------- |
-| **Syntax:** | call EMF_fnc_resizeMapMarkers;  |
-| **Parameters:** |  |
-| **Return Value:** |  |
+| **Syntax:** | [\<Params\>, \<Key\>] call EMF_fnc_getParamValue;  |
+| **Parameters:** | Params: Array - Array of Arrays of keys and values. |
+|  | Key: String - Key to access from array. |
+| **Return Value:** | Any - Returns Value of key. |
 
 **Examples**
 ```sqf
-call EMF_fnc_resizeMapMarkers;
+[[["Param1", "Value1"], ["Param2", 5]], "Param2"] call EMF_fnc_getParamValue;
+```
+### nearestPlayer
+Returns the nearest player to unit.
+
+**Syntax**
+
+|  |  |
+| ------------- | ------------- |
+| **Syntax:** | [\<Unit\>] call EMF_fnc_nearestPlayer;  |
+| **Parameters:** | Unit: Object - Object to use as the root point of search. |
+| **Return Value:** | Object - Returns nearest player to Unit. |
+
+**Examples**
+```sqf
+[this] call EMF_fnc_nearestPlayer;
 ```
 ## init functions
 Functions that are automatically calledupon mission start.
 ### setSkill
 A function that sets AI skills to use area suppression instead of accurate suppression
-
 ### blockTextChat
 A function that removes unnecessary radio channels and adds a channel for tentative plans and one for zeus interaction.
-
+### resizeMapMarkers
+Keep marker size consistent, can be disabled by client.
