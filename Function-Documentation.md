@@ -19,6 +19,7 @@ This page details the usage of functions and how to call them.
   * [limitedRespawns](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#limitedrespawns-1)
   * [limitedRespawnsSet](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#limitedrespawnsset)
 * [**Eric's Damage Handling Modification (EDHM)**](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#erics-damage-handling-modification)
+  * [edhm_vehicleinit](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#edhm_vehicleinit)
   * [armorFire](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#armorfire)
   * [handleCameraEffects](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#handlecameraeffects)
   * [handleEffects](https://github.com/Tapawingo/Eric-s-Mission-Framework/wiki/Function-Documentation#handleeffects)
@@ -207,24 +208,24 @@ This function sets the amount of respawns, it's a utility incase the zeus sees a
 ```
 *** 
 ## Eric's Damage Handling Modification
-### ehdm_vehicleInit
+### edhm_vehicleInit
 Initializes EDHM on vehicle, this making it so the vehicle will only be disabled and not destroyed upon full damage. Armor will catch fire and the crew will catch fire aswell.
 
 **Syntax**
 
 |  |  |
 | ------------- | ------------- |
-| **Syntax:** | [\<vehicle\>] call EMF_fnc_ehdm_vehicleInit;  |
+| **Syntax:** | [\<vehicle\>] call EMF_fnc_edhm_vehicleInit;  |
 | **Parameters:** | vehicle: Object - Vehicle to apply EDHM to. |
 | **Return Value:** | None. |
 
 **Examples**
 ```sqf
-[this] call EMF_fnc_ehdm_vehicleInit;
+[this] call EMF_fnc_edhm_vehicleInit;
 ```
 ***
 ### armorFire
-Handles armor on fire for EHDM.
+Handles armor on fire for EDHM.
 
 **Syntax**
 
@@ -240,7 +241,7 @@ Handles armor on fire for EHDM.
 ```
 ***
 ### handleCameraEffects
-Handles visual effects in EHDM.
+Handles visual effects in EDHM.
 
 **Syntax**
 
@@ -258,7 +259,7 @@ Handles visual effects in EHDM.
 ```
 ***
 ### handleEffects
-Handles explosion effects for EHDM.
+Handles explosion effects for EDHM.
 
 **Syntax**
 
@@ -275,7 +276,7 @@ Handles explosion effects for EHDM.
 ```
 ***
 ### handleMedical
-Handles local unit injuries for EHDM.
+Handles local unit injuries for EDHM.
 
 **Syntax**
 
@@ -291,7 +292,7 @@ Handles local unit injuries for EHDM.
 ```
 ***
 ### handleUnitOnFire
-Handles units on fire for EHDM.
+Handles units on fire for EDHM.
 
 **Syntax**
 
