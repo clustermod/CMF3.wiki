@@ -1,1 +1,1 @@
-Page has been moved to cluster-community wiki: https://zeus.cluster-community.com/index.php/KosherArsenal_Tutorial
+This page has been moved to the cluster community wiki: https://zeus.cluster-community.com/index.php/KosherArsenal_Tutorial
